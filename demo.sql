@@ -1,0 +1,15 @@
+INSERT INTO category (id,name,fatherid,delstatus) VALUES (1,'二手书',0,0),(2,'计算机',1,0),(3,'通识读物',1,0);
+INSERT INTO product (id,productno,productname,filename,price,tprice,fid,sid,content,delstatus,issj,istj,saver,leibie) VALUES (1,'BOOK1','编译原理','book1.svg',60,12,1,2,'模拟书目',0,'yes','no','1','示例');
+INSERT INTO product (id,productno,productname,filename,price,tprice,fid,sid,content,delstatus,issj,istj,saver,leibie) VALUES (2,'BOOK2','算法笔记','book2.svg',45,0,1,2,'模拟书目',0,'yes','no','1','示例');
+INSERT INTO product (id,productno,productname,filename,price,tprice,fid,sid,content,delstatus,issj,istj,saver,leibie) VALUES (3,'BOOK3','操作系统','book3.svg',22,0,1,2,'模拟书目',0,'yes','no','1','示例');
+INSERT INTO product (id,productno,productname,filename,price,tprice,fid,sid,content,delstatus,issj,istj,saver,leibie) VALUES (4,'BOOK4','数据库实践','book4.svg',34,0,1,2,'模拟书目',0,'yes','no','1','示例');
+INSERT INTO product (id,productno,productname,filename,price,tprice,fid,sid,content,delstatus,issj,istj,saver,leibie) VALUES (5,'BOOK5','网络基础','book5.svg',29,0,1,2,'模拟书目',0,'yes','no','1','示例');
+INSERT INTO product (id,productno,productname,filename,price,tprice,fid,sid,content,delstatus,issj,istj,saver,leibie) VALUES (6,'BOOK6','离散数学','book6.svg',21,0,1,2,'模拟书目',0,'yes','no','1','示例');
+INSERT INTO product (id,productno,productname,filename,price,tprice,fid,sid,content,delstatus,issj,istj,saver,leibie) VALUES (7,'BOOK7','设计模式','book7.svg',27,0,1,2,'模拟书目',0,'yes','no','1','示例');
+INSERT INTO product (id,productno,productname,filename,price,tprice,fid,sid,content,delstatus,issj,istj,saver,leibie) VALUES (8,'BOOK8','数据结构','book8.svg',16,0,1,2,'模拟书目',0,'yes','no','1','示例');
+INSERT INTO product (id,productno,productname,filename,price,tprice,fid,sid,content,delstatus,issj,istj,saver,leibie) VALUES (9,'BOOK9','植物观察','book9.svg',25,0,1,3,'模拟书目',0,'yes','no','1','示例');
+INSERT INTO product (id,productno,productname,filename,price,tprice,fid,sid,content,delstatus,issj,istj,saver,leibie) VALUES (10,'BOOK10','星图入门','book10.svg',10,0,1,3,'模拟书目',0,'yes','no','1','示例');
+INSERT INTO product (id,productno,productname,filename,price,tprice,fid,sid,content,delstatus,issj,istj,saver,leibie) VALUES (11,'BOOK11','色彩练习','book11.svg',14,0,1,3,'模拟书目',0,'yes','no','1','示例');
+INSERT INTO product (id,productno,productname,filename,price,tprice,fid,sid,content,delstatus,issj,istj,saver,leibie) VALUES (12,'BOOK12','建筑速写','book12.svg',18,0,1,3,'模拟书目',0,'yes','no','1','示例');
+INSERT INTO product (id,productno,productname,filename,price,tprice,fid,sid,content,delstatus,issj,istj,saver,leibie) VALUES (13,'BOOK13','下架样本','book13.svg',88,0,1,3,'模拟书目',0,'no','no','1','示例');
+INSERT INTO product (id,productno,productname,filename,price,tprice,fid,sid,content,delstatus,issj,istj,saver,leibie) VALUES (14,'BOOK14','删除样本','book14.svg',99,0,1,3,'模拟书目',1,'yes','no','1','示例');
